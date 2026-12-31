@@ -6,9 +6,9 @@
   "dependencies": {
     "@chatbotx.io/logger": "workspace:*",
     "@chatbotx.io/sdk": "workspace:*",
-    "@googleapis/sheets": "^18.1.2",
+    "@googleapis/sheets": "^18.3.0",
     "google-auth-library": "catalog:",
-    "googleapis-common": "^9.3.1"
+    "googleapis-common": "^9.4.2"
   },
   "devDependencies": {
     "@chatbotx.io/typescript-config": "workspace:*",
